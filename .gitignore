@@ -1,0 +1,7 @@
+.build/
+build/
+DerivedData/
+*.o
+*.a
+test_runner
+.DS_Store
